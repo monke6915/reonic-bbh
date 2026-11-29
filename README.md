@@ -4,7 +4,7 @@
 
 A hackathon prototype of a feature for an installer's site-visit app, built at Big Berlin Hack 3 (28 to 29 Nov 2026, Berlin) for Reonic's track by team Horúce Mačičky. Not made by, affiliated with or connected to Reonic.
 
-- **Video (2 min):** [VIDEO LINK]
+- **Video (2 min):** https://youtu.be/jMuM9F1T9qI
 - **Read first:** [What it does](#what-it-does), [What we measured](#what-we-measured), [How it works](#how-it-works).
 
 ## What it does
